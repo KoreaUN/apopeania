@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "가계부",
+    "slug": "apopeania",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.apopeania.expensetracker"
+    },
+    "platforms": ["android", "ios"],
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}
